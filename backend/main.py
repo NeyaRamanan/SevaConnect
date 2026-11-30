@@ -45,7 +45,10 @@ GEMINI_MODEL = "gemini-3.8-flash"
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://sevaconnect-frontend-u4ji.onrender.com",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
